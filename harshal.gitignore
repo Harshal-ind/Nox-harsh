@@ -1,0 +1,4 @@
+users.csv
+expenses.csv
+expenses_*.csv
+__pycache__/
